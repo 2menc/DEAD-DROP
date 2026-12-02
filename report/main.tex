@@ -14,7 +14,7 @@
 \usepackage[italian]{cleveref}  % must be loaded after hyperref
 
 % Red placeholder for parts still to be written
-\newcommand{\todo}[1]{\textcolor{red}{TODO: #1]}}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 
 % Includes a mockup image if the file exists, otherwise prints a framed placeholder
 \newcommand{\mockup}[2]{%
@@ -91,7 +91,7 @@ l'amministratore.
   \renewcommand{\arraystretch}{1.3}
   \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
     \toprule
-    \textbf{Personas} & \textbf{Scenarios} \\
+    \textbf{Personas/proto-personas} & \textbf{Scenarios} \\
     \midrule
     \textbf{Luca, 24 anni, laureando fuorisede (dropper).}
     A fine giugno lascia Cesena e ha in casa uno stendino, un microonde e una
@@ -116,7 +116,7 @@ l'amministratore.
     punto entro il tempo a disposizione, ritira il pacco e conferma il ritiro
     inserendo il codice. \\
     \midrule
-    \textbf{Sofia, 22 anni, studentessa ipovedente (dropper e agente).}
+    \textit{proto-personas} \textbf{Sofia, 22 anni, studentessa ipovedente (dropper e agente).}
     Utilizza lo smartphone con lo screen reader e lo zoom di sistema. Le
     interfacce basate su mappe e su indicazioni solo cromatiche le risultano
     spesso inutilizzabili.
@@ -142,7 +142,7 @@ l'amministratore.
   \label{tab:personas}
 \end{table}
 
-\subsubsection{Necessità emerse dagli scenari}
+\subsubsection{Necessità e domande emerse dagli scenari}
 \label{sec:domande-scenari}
 
 Da ogni scenario abbiamo ricavato delle necessità progettuali a cui il design deve rispondere (\cref{tab:domande}).
@@ -153,7 +153,7 @@ Da ogni scenario abbiamo ricavato delle necessità progettuali a cui il design d
   \renewcommand{\arraystretch}{1.3}
   \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.35\textwidth} >{\raggedright\arraybackslash}X}
     \toprule
-    \textbf{Elemento dello scenario} & \textbf{Necessità emersa} \\
+    \textbf{Elemento dello scenario} & \textbf{Necessità/domanda emersa} \\
     \midrule
     Luca ha poco tempo durante il trasloco
       & Ridurre al minimo i passaggi necessari per pubblicare un contratto. \\
@@ -162,12 +162,12 @@ Da ogni scenario abbiamo ricavato delle necessità progettuali a cui il design d
     Chiara accetta un contratto
       & Capire che chi accetta un contratto si impegna a rispettare la scadenza per il ritiro\\
     Chiara non conosce la città
-      & Comunicare la zona in modo comprensibile a chi non conosce il posto\\
+      & Come passare dalla posizione in coordinate alla posizione nello spazio fisico? \\
     Sofia indica il punto di deposito
       & Trovare un'alternativa accessibile alla selezione su mappa, che comunque sia distcretamente rapida \\
     Sofia verifica lo stato del contratto
       & Assicurarsi che lo stato sia comprensibile senza affidarsi al solo colore \\
-    Elena controlla i depositi
+    Elena controlla i depositi. Come mostrare in modo evidente il tempo residuo e le informazioni del drop?
       & Riuscire a confrontare rapidamente contratto e foto di deposito \\
     \bottomrule
   \end{tabularx}
@@ -175,7 +175,52 @@ Da ogni scenario abbiamo ricavato delle necessità progettuali a cui il design d
   \label{tab:domande}
 \end{table}
 
-\subsection{Progettazione dei mockup}
+\subsection{Struttura del progetto}
+\subsubsection{Elenco delle schermate principali e più caratteristiche}
+\begin{itemize}
+    \item Login/registrazione;
+    \item home (bacheca con ricerca e filtri);
+    \item contratto;
+    \item pubblica/modifica contratto;
+    \item profilo (contratti pubblicati, drop ritirati, contratti in corso);
+    \item Notifiche
+    \item Admin    
+\end{itemize}
+
+\subsubsection{Ruoli e responsabilità del dettaglio contratti}
+
+% Required packages: booktabs, tabularx, array, float
+\begin{table}[H]
+  \centering
+  \small
+  \renewcommand{\arraystretch}{1.3}
+  % 1 fixed column for the state + 3 flexible columns (one per role)
+  \begin{tabularx}{\textwidth}{l
+      >{\raggedright\arraybackslash}X
+      >{\raggedright\arraybackslash}X
+      >{\raggedright\arraybackslash}X}
+    \toprule
+    \textbf{Stato} & \textbf{utente} & \textbf{Dropper} & \textbf{Agente} \\
+    \midrule
+    Disponibile & accetta, segnala & codice, modifica, annulla  & --- \\
+    Accettato   & ---  & codice, foto deposito, chat& coordinate, countdown, rinuncia \\
+    Ritirato    & ---              & riepilogo & riepilogo (nei pacchi ritirati) \\
+    Scaduto o Rimosso & ---        & visibile solo nel profilo & --- \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Azioni possibili per ogni ruolo in base allo stato del contratto. "---" = \textit{nessun accesso}}.
+  \label{tab:contratti}
+\end{table}
+
+\subsection{Progettazione}
+
+\subsubsection{Progettazione degli sketch}
+\todo{}
+
+\subsubsection{Progettazione dei wireframe}
+\todo{}
+
+\subsubsection{Progettazione dei mockup iniziali}
 \label{sec:mockup-v1}
 
 A partire dalle esigenze individuate attraverso personas e scenarios, abbiamo
@@ -186,7 +231,7 @@ versione mobile e adattando successivamente le schermate alla versione desktop.
 riutilizzabili, palette e contrasto, come sono state affrontate le domande
 di \cref{tab:domande}}
 
-\subsubsection{Versione mobile}
+\paragraph{Versione mobile}\mbox{}\\
 \label{sec:mockup-mobile}
 
 \begin{figure}[H]
@@ -198,7 +243,7 @@ di \cref{tab:domande}}
   \label{fig:v1-mobile}
 \end{figure}
 
-\subsubsection{Versione desktop}
+\paragraph{Versione desktop}\mbox{}\\
 \label{sec:mockup-desktop}
 
 \begin{figure}[H]
@@ -207,6 +252,9 @@ di \cref{tab:domande}}
   \caption{Prima versione dei mockup desktop: bacheca dei contratti.}
   \label{fig:v1-desktop}
 \end{figure}
+
+\subsubsection{Prototipo}
+\todo{}
 
 \subsection{Focus group di controllo}
 \label{sec:focus-group}
