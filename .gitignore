@@ -1,0 +1,18 @@
+# Dependencies
+
+# Build output (Vite / Tailwind)
+dist/
+
+# Local config and secrets
+.env
+config.php
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+
+# Editors
+.vscode/*
