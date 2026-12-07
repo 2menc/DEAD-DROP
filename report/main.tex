@@ -1,5 +1,8 @@
 \documentclass{article}
 
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{subcaption}
 \usepackage[utf8]{inputenc}
 \usepackage[italian]{babel}
 \usepackage{alltt, fancyvrb, url}
@@ -215,17 +218,49 @@ Da ogni scenario abbiamo ricavato delle necessità progettuali a cui il design d
 \subsection{Progettazione}
 
 \subsubsection{Progettazione degli sketch}
-\todo{}
+\label{sec:sketch}
 
+Dopo aver individuato gli utenti di riferimento e analizzato i principali scenari d'uso, si è passati alla fase di progettazione preliminare dell'interfaccia attraverso la realizzazione di sketch.
+Questi rappresentano una prima idea della disposizione degli elementi nelle diverse schermate e permettono di ragionare sulla struttura e sulla navigazione dell'applicazione, senza concentrarsi ancora sugli aspetti grafici e stilistici.
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.30\textwidth}
+        \includegraphics[width=\textwidth]{sketches/home_sketch.jpeg}
+        \caption{Schermata home mobile, che coincide con la "bacheca" di tutti i contratti disponibili.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \includegraphics[width=\textwidth]{sketches/contratto_sketch.jpeg}
+        \caption{Schermata di visualizzazione/accettazione contratto, possibilità di visualizzazione di tutte le foto pubblicate dell'artiolo con più dettagli su di esso nella descrizione.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \includegraphics[width=\textwidth]{sketches/pubblicazione_sketch.jpeg}
+        \caption{Schermata di pubblicazione di un contratto con l'inserimento di tutte le specifiche necessarie alla pubblicazione}
+    \end{subfigure}
+    \hfill
+    \label{fig:sketch}
+\end{figure}
+\begin{figure}[H]
+    
+    \begin{subfigure}[b]{0.40\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{sketches/contrattoAcccettato_sketch.jpeg}
+        \caption{Schermata di un contratto che è sttao accecttato, con la possibilità di scambiare dei commenti con l'utente pubblicatore del contratto}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.40\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{sketches/profilo_sketch.jpeg}
+        \caption{Schermata del porfilo personale dell'utente con la possibilità di visualizzazione dei contratti accettati e pubblicati}
+    \end{subfigure}
+\end{figure}
 \subsubsection{Progettazione dei wireframe}
 \todo{}
 
 \subsubsection{Progettazione dei mockup iniziali}
 \label{sec:mockup-v1}
-
-A partire dalle esigenze individuate attraverso personas e scenarios, abbiamo
-realizzato una prima versione dei mockup utilizzando Figma, partendo dalla
-versione mobile e adattando successivamente le schermate alla versione desktop.
 
 \todo{scelte principali: struttura della navigazione, componenti
 riutilizzabili, palette e contrasto, come sono state affrontate le domande
