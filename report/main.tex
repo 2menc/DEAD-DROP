@@ -256,36 +256,177 @@ Questi rappresentano una prima idea della disposizione degli elementi nelle dive
         \caption{Schermata del porfilo personale dell'utente con la possibilità di visualizzazione dei contratti accettati e pubblicati}
     \end{subfigure}
 \end{figure}
+\newpage
 \subsubsection{Progettazione dei wireframe}
-\todo{}
+\label{sec:wireframe}
+
+A partire dalle idee sviluppate durante la realizzazione degli sketch, si è proceduto alla progettazione dei wireframe, con l'obiettivo di definire in modo più preciso la struttura e la disposizione degli elementi all'interno delle diverse schermate.
+
+A differenza degli sketch, i wireframe presentano una rappresentazione più ordinata e dettagliata dell'interfaccia, pur mantenendo un'impostazione essenziale e priva di particolari elementi stilistici. In questa fase l'attenzione si è concentrata principalmente sull'organizzazione dei contenuti, sulla disposizione dei pulsanti e sulla navigazione tra le schermate.
+
+Le diverse schermate condividono alcuni elementi comuni, tra cui la barra di navigazione superiore, mantenendo così una maggiore coerenza nell'utilizzo dell'applicazione.
+
+Di seguito vengono mostrati i wireframe realizzati per le principali funzionalità dell'applicazione, riprendendo e approfondendo le soluzioni individuate nella fase precedente.
+
+\begin{figure}[H]
+    \centering
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{wireframes/home_wireframe.jpg}}
+        \caption{Schermata home, con la bacheca dei contratti disponibili e il pulsante per la creazione di un nuovo annuncio posizionato centralmente.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{wireframes/contratto_wireframe.jpg}}
+        \caption{Schermata di visualizzazione di un contratto, con la fotografia dell'articolo nella parte superiore, le relative informazioni e il pulsante per accettare il contratto nella parte inferiore.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{wireframes/pubblicazione_wireframe.jpg}}
+        \caption{Schermata di pubblicazione di un contratto, con un selettore per il caricamento delle fotografie, i campi da compilare, tra cui una mappa, e il pulsante di conferma.}
+    \end{subfigure}
+    \hfill
+    \label{fig:wireframe}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}[b]{0.40\textwidth}
+        \centering
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{wireframes/contrattoAccettato_wireframe.jpg}}
+        \caption{Schermata di un contratto accettato, che riprende la struttura della schermata di visualizzazione contratto e introduce ulteriori pulsanti per consentire l'interazione dell'utente.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.40\textwidth}
+        \centering
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{wireframes/profilo_wireframe.jpg}}
+        \caption{Schermata del profilo personale, con un selettore per distinguere le tipologie di annunci, il pulsante per crearne uno nuovo e l'elenco degli annunci dell'utente.}
+    \end{subfigure}
+\end{figure}
 
 \subsubsection{Progettazione dei mockup iniziali}
 \label{sec:mockup-v1}
 
-\todo{scelte principali: struttura della navigazione, componenti
-riutilizzabili, palette e contrasto, come sono state affrontate le domande
-di \cref{tab:domande}}
+A seguito delle analisi e delle fasi di progettazione preliminare descritte in precedenza, si è passati alla realizzazione dei mockup dell'applicazione. Inizialmente sono state progettate le interfacce per dispositivi mobili e, successivamente, quelle per la versione desktop, adattando la disposizione degli elementi alle diverse dimensioni dello schermo.
+
+Per la definizione dell'aspetto grafico è stata scelta la palette di colori *Indigo*, proposta dal framework Tailwind CSS. La scelta dei colori e la loro distribuzione all'interno delle interfacce sono state effettuate tenendo conto del principio del contrasto cromatico, con l'obiettivo di garantire una buona leggibilità e rendere immediatamente riconoscibili gli elementi principali dell'interfaccia.
+
+Tra i componenti condivisi dalle diverse schermate troviamo la barra di navigazione superiore, che mantiene una struttura coerente tra le due versioni, presentandosi in una forma più essenziale e semplificata sui dispositivi mobili.
+
+Per la visualizzazione dei contratti disponibili è stata adottata una struttura basata su card, ciascuna delle quali presenta nella parte superiore una fotografia dell'articolo e, nella parte inferiore, una breve descrizione con le principali informazioni relative al contratto. Questa soluzione permette di organizzare i contenuti in modo ordinato e facilita la consultazione dei diversi annunci da parte degli utenti.
 
 \paragraph{Versione mobile}\mbox{}\\
 \label{sec:mockup-mobile}
 
 \begin{figure}[H]
-  \centering
-  \mockup{img/v1/mobile-bacheca.png}{0.3\textwidth}\hfill
-  \mockup{img/v1/mobile-dettaglio.png}{0.3\textwidth}\hfill
-  \mockup{img/v1/mobile-pubblica.png}{0.3\textwidth}
-  \caption{Prima versione dei mockup mobile: bacheca, dettaglio contratto e pubblicazione.}
-  \label{fig:v1-mobile}
+    \centering
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{initialMockups/homeMobile_mockup.jpg}}
+        \caption{Schermata home.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{initialMockups/contrattoMobile_mockup.jpg}}
+        \caption{Schermata di visualizzazione di un contratto.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{initialMockups/pubblicazioneMobile_mockup.jpg}}
+        \caption{Schermata di pubblicazione di un contratto.}
+    \end{subfigure}
+    \hfill
+    \label{fig:wireframe}
 \end{figure}
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}[b]{0.30\textwidth}
+        \centering
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{initialMockups/contrattoAccettatoMobile_mockup.jpg}}
+        \caption{Schermata di un contratto accettato.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.30\textwidth}
+        \centering
+        \setlength{\fboxrule}{0.8pt}
+        \setlength{\fboxsep}{0pt}
+        \fbox{\includegraphics[width=\textwidth]{initialMockups/profiloMobile_mockup.jpg}}
+        \caption{Schermata del profilo personale.}
+    \end{subfigure}
+\end{figure}
+
 
 \paragraph{Versione desktop}\mbox{}\\
 \label{sec:mockup-desktop}
 
 \begin{figure}[H]
-  \centering
-  \mockup{img/v1/desktop-bacheca.png}{0.9\textwidth}
-  \caption{Prima versione dei mockup desktop: bacheca dei contratti.}
-  \label{fig:v1-desktop}
+    \centering
+    \setlength{\fboxrule}{0.8pt}
+    \setlength{\fboxsep}{0pt}
+    \fbox{\includegraphics[width=0.80\textwidth]{initialMockups/homeDesktop_mockup.jpg}}
+    \caption{Schermata del profilo personale.}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.8pt}
+    \setlength{\fboxsep}{0pt}
+    \fbox{\includegraphics[width=0.80\textwidth]{initialMockups/pubblicazioneDesktop_mockup.jpg}}
+    \caption{Schermata dei pubblicazione di un contratto.}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.8pt}
+    \setlength{\fboxsep}{0pt}
+    \fbox{\includegraphics[width=0.80\textwidth]{initialMockups/contrattoAccettatoDesktop_mockup.jpg}}
+    \caption{Schermata di un contratto accettato.}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.8pt}
+    \setlength{\fboxsep}{0pt}
+    \fbox{\includegraphics[width=0.80\textwidth]{initialMockups/segnalazioniDesktop_mockup.jpg}}
+    \caption{Schermata delle segnalazioni, admin.}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.8pt}
+    \setlength{\fboxsep}{0pt}
+    \fbox{\includegraphics[width=0.80\textwidth]{initialMockups/utentiDesktop_mockup.jpg}}
+    \caption{Schermata degli utenti iscritti alla piattaforma, admin.}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.8pt}
+    \setlength{\fboxsep}{0pt}
+    \fbox{\includegraphics[width=0.80\textwidth]{initialMockups/statisticheDesktop_mockup.jpg}}
+    \caption{Schermata delle statistiche, admin.}
+
 \end{figure}
 
 \subsubsection{Prototipo}
